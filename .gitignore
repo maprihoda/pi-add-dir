@@ -1,0 +1,13 @@
+# Editor and local code index
+.vscode/
+.codegraph/
+
+# Dependencies and generated output
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# macOS metadata
+.DS_Store
+._*
