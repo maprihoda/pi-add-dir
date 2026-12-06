@@ -1,5 +1,5 @@
 {
-  "name": "@henryqw/pi-add-dir",
+  "name": "@maprihoda/pi-add-dir",
   "version": "3.5.0",
   "description": "Add external directories to a Pi session with context, skills, and file search.",
   "keywords": [
@@ -16,7 +16,6 @@
   "license": "MIT",
   "files": [
     "LICENSE",
-    "example.png",
     "extensions",
     "README.md"
   ],
@@ -32,11 +31,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/HenryQW/pi-harness.git",
-    "directory": "extensions/pi-add-dir"
+    "url": "git+https://github.com/maprihoda/pi-add-dir.git"
   },
   "bugs": {
-    "url": "https://github.com/HenryQW/pi-harness/issues"
+    "url": "https://github.com/maprihoda/pi-add-dir/issues"
   },
   "publishConfig": {
     "access": "public"
@@ -44,8 +42,7 @@
   "pi": {
     "extensions": [
       "./extensions/add-dir.ts"
-    ],
-    "image": "https://raw.githubusercontent.com/HenryQW/pi-harness/main/extensions/pi-add-dir/example.png"
+    ]
   },
   "dependencies": {
     "@henryqw/pi-config-store": "^4.0.0",
